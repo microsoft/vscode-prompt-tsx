@@ -1,3 +1,5 @@
+> This repo is archvied. prompt-tsx was an important tool for us in the era of one-shot 16K context windows where every byte needed to be optimized. Modern models ingest much more context much more cheaply, and prompt caching is far more important than tailoring what content fits in a single prompt. We've retired our code that uses prompt-tsx and will no longer maintain it.
+
 # @vscode/prompt-tsx
 
 This library enables you to declare prompts using TSX when you develop VS Code extensions that integrate with Copilot Chat. To learn more, check out our [documentation](https://code.visualstudio.com/api/extension-guides/chat) or fork our quickstart [sample](https://github.com/microsoft/vscode-extension-samples/tree/main/chat-sample).
